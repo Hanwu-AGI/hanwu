@@ -1,42 +1,42 @@
 [
   {
-    "token": "FLOKI",
-    "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
-    "signal": "SELL",
-    "confidence": 0.86,
-    "price": 0.03691981,
-    "volume_24h": 2716870.08,
-    "price_change_24h": -3.92,
-    "timestamp": "2026-11-30T23:54:27.942850"
-  },
-  {
-    "token": "PEPE",
-    "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
-    "signal": "SELL",
-    "confidence": 0.84,
-    "price": 0.04590211,
-    "volume_24h": 317376.05,
-    "price_change_24h": 22.85,
-    "timestamp": "2026-11-30T23:54:27.942834"
-  },
-  {
     "token": "DOGE2",
     "address": "0xba8a621b4a54e61c442f5ec623687e2a942225ef",
-    "signal": "HOLD",
-    "confidence": 0.76,
-    "price": 0.04714936,
-    "volume_24h": 3327248.42,
-    "price_change_24h": -0.61,
-    "timestamp": "2026-11-30T23:54:27.942823"
+    "signal": "BUY",
+    "confidence": 0.83,
+    "price": 0.02742725,
+    "volume_24h": 4305754.81,
+    "price_change_24h": -9.34,
+    "timestamp": "2026-12-01T13:52:48.681653"
+  },
+  {
+    "token": "FLOKI",
+    "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
+    "signal": "BUY",
+    "confidence": 0.79,
+    "price": 0.01166838,
+    "volume_24h": 1404678.32,
+    "price_change_24h": 7.14,
+    "timestamp": "2026-12-01T13:52:48.681637"
   },
   {
     "token": "WOJAK",
     "address": "0x5026f006b85729a8b14553fae6af249ad16c9aab",
-    "signal": "BUY",
-    "confidence": 0.76,
-    "price": 0.01470591,
-    "volume_24h": 3828130.81,
-    "price_change_24h": 7.96,
-    "timestamp": "2026-11-30T23:54:27.942843"
+    "signal": "HOLD",
+    "confidence": 0.7,
+    "price": 0.00381243,
+    "volume_24h": 1291520.0,
+    "price_change_24h": 2.89,
+    "timestamp": "2026-12-01T13:52:48.681649"
+  },
+  {
+    "token": "PEPE",
+    "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+    "signal": "HOLD",
+    "confidence": 0.65,
+    "price": 0.02552043,
+    "volume_24h": 4726176.84,
+    "price_change_24h": 11.19,
+    "timestamp": "2026-12-01T13:52:48.681644"
   }
 ]
