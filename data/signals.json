@@ -1,52 +1,32 @@
 [
   {
-    "token": "FLOKI",
-    "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
-    "signal": "SELL",
-    "confidence": 0.92,
-    "price": 0.06448,
-    "volume_24h": 1905353.55,
-    "price_change_24h": 17.29,
-    "timestamp": "2026-12-03T15:11:47.169447"
+    "token": "PEPE",
+    "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+    "signal": "BUY",
+    "confidence": 0.94,
+    "price": 0.03865275,
+    "volume_24h": 3017636.06,
+    "price_change_24h": 4.19,
+    "timestamp": "2026-12-04T08:45:17.946207"
+  },
+  {
+    "token": "WOJAK",
+    "address": "0x5026f006b85729a8b14553fae6af249ad16c9aab",
+    "signal": "HOLD",
+    "confidence": 0.79,
+    "price": 0.08938419,
+    "volume_24h": 1325249.49,
+    "price_change_24h": 7.45,
+    "timestamp": "2026-12-04T08:45:17.946198"
   },
   {
     "token": "SHIB",
     "address": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
     "signal": "BUY",
-    "confidence": 0.73,
-    "price": 0.07409106,
-    "volume_24h": 4036787.27,
-    "price_change_24h": -0.94,
-    "timestamp": "2026-12-03T15:11:47.169466"
-  },
-  {
-    "token": "DOGE2",
-    "address": "0xba8a621b4a54e61c442f5ec623687e2a942225ef",
-    "signal": "HOLD",
-    "confidence": 0.68,
-    "price": 0.09703106,
-    "volume_24h": 3724793.51,
-    "price_change_24h": -9.43,
-    "timestamp": "2026-12-03T15:11:47.169473"
-  },
-  {
-    "token": "PEPE",
-    "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
-    "signal": "HOLD",
-    "confidence": 0.67,
-    "price": 0.08041835,
-    "volume_24h": 4695262.76,
-    "price_change_24h": 13.89,
-    "timestamp": "2026-12-03T15:11:47.169480"
-  },
-  {
-    "token": "WOJAK",
-    "address": "0x5026f006b85729a8b14553fae6af249ad16c9aab",
-    "signal": "BUY",
-    "confidence": 0.65,
-    "price": 0.09707653,
-    "volume_24h": 676467.35,
-    "price_change_24h": 7.21,
-    "timestamp": "2026-12-03T15:11:47.169458"
+    "confidence": 0.69,
+    "price": 0.0420149,
+    "volume_24h": 2667162.61,
+    "price_change_24h": 12.6,
+    "timestamp": "2026-12-04T08:45:17.946213"
   }
 ]

@@ -1,10 +1,10 @@
 {
-  "total_trades": 1991,
+  "total_trades": 1992,
   "total_wins": 1278,
-  "total_losses": 713,
+  "total_losses": 714,
   "win_rate": 64.2,
-  "total_profit": 3.271167,
-  "current_balance": 4.271167,
-  "last_update": "2026-12-03T15:11:47.190820",
-  "cycle_count": 3290
+  "total_profit": 3.267812,
+  "current_balance": 4.267812,
+  "last_update": "2026-12-04T08:45:17.968410",
+  "cycle_count": 3291
 }
