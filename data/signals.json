@@ -1,42 +1,52 @@
 [
   {
-    "token": "WOJAK",
-    "address": "0x5026f006b85729a8b14553fae6af249ad16c9aab",
-    "signal": "SELL",
-    "confidence": 0.92,
-    "price": 0.05157161,
-    "volume_24h": 3395427.71,
-    "price_change_24h": 9.99,
-    "timestamp": "2026-12-06T14:37:47.630603"
-  },
-  {
-    "token": "DOGE2",
-    "address": "0xba8a621b4a54e61c442f5ec623687e2a942225ef",
-    "signal": "BUY",
-    "confidence": 0.89,
-    "price": 0.07143695,
-    "volume_24h": 193226.81,
-    "price_change_24h": 3.56,
-    "timestamp": "2026-12-06T14:37:47.630609"
-  },
-  {
     "token": "SHIB",
     "address": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
     "signal": "BUY",
-    "confidence": 0.88,
-    "price": 0.09228429,
-    "volume_24h": 2804028.0,
-    "price_change_24h": 6.86,
-    "timestamp": "2026-12-06T14:37:47.630588"
+    "confidence": 0.97,
+    "price": 0.05462281,
+    "volume_24h": 2687145.26,
+    "price_change_24h": -5.97,
+    "timestamp": "2026-12-06T22:12:23.043438"
   },
   {
     "token": "PEPE",
     "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+    "signal": "HOLD",
+    "confidence": 0.93,
+    "price": 0.09701916,
+    "volume_24h": 277117.76,
+    "price_change_24h": 20.33,
+    "timestamp": "2026-12-06T22:12:23.043427"
+  },
+  {
+    "token": "DOGE2",
+    "address": "0xba8a621b4a54e61c442f5ec623687e2a942225ef",
+    "signal": "HOLD",
+    "confidence": 0.89,
+    "price": 0.09033267,
+    "volume_24h": 3536264.11,
+    "price_change_24h": 6.46,
+    "timestamp": "2026-12-06T22:12:23.043432"
+  },
+  {
+    "token": "FLOKI",
+    "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
     "signal": "BUY",
-    "confidence": 0.87,
-    "price": 0.08500382,
-    "volume_24h": 1893852.16,
-    "price_change_24h": -1.33,
-    "timestamp": "2026-12-06T14:37:47.630597"
+    "confidence": 0.82,
+    "price": 0.05197316,
+    "volume_24h": 1808185.75,
+    "price_change_24h": 22.19,
+    "timestamp": "2026-12-06T22:12:23.043411"
+  },
+  {
+    "token": "WOJAK",
+    "address": "0x5026f006b85729a8b14553fae6af249ad16c9aab",
+    "signal": "HOLD",
+    "confidence": 0.69,
+    "price": 0.02760344,
+    "volume_24h": 1425117.87,
+    "price_change_24h": 12.63,
+    "timestamp": "2026-12-06T22:12:23.043420"
   }
 ]
