@@ -21976,5 +21976,38 @@
     "new_balance": 0.998386,
     "confidence": 0.97,
     "timestamp": "2026-12-06T22:12:23.043449"
+  },
+  {
+    "action": "BUY",
+    "token": "PEPE",
+    "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+    "amount": 0.0071,
+    "outcome": "LOSS",
+    "profit_loss": -0.002326,
+    "new_balance": 0.997674,
+    "confidence": 0.96,
+    "timestamp": "2026-12-07T14:34:28.853566"
+  },
+  {
+    "action": "BUY",
+    "token": "WOJAK",
+    "address": "0x5026f006b85729a8b14553fae6af249ad16c9aab",
+    "amount": 0.0078,
+    "outcome": "LOSS",
+    "profit_loss": -0.003518,
+    "new_balance": 0.994156,
+    "confidence": 0.9,
+    "timestamp": "2026-12-07T14:34:28.853586"
+  },
+  {
+    "action": "BUY",
+    "token": "FLOKI",
+    "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
+    "amount": 0.0124,
+    "outcome": "WIN",
+    "profit_loss": 0.003856,
+    "new_balance": 0.998011,
+    "confidence": 0.89,
+    "timestamp": "2026-12-07T14:34:28.853593"
   }
 ]
