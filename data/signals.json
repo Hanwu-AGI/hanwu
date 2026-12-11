@@ -1,32 +1,52 @@
 [
   {
-    "token": "WOJAK",
-    "address": "0x5026f006b85729a8b14553fae6af249ad16c9aab",
-    "signal": "SELL",
-    "confidence": 0.78,
-    "price": 0.00867854,
-    "volume_24h": 925955.55,
-    "price_change_24h": -10.91,
-    "timestamp": "2026-12-10T19:58:13.743934"
+    "token": "DOGE2",
+    "address": "0xba8a621b4a54e61c442f5ec623687e2a942225ef",
+    "signal": "BUY",
+    "confidence": 0.87,
+    "price": 0.02421324,
+    "volume_24h": 4194822.91,
+    "price_change_24h": -2.22,
+    "timestamp": "2026-12-11T10:00:11.139999"
   },
   {
     "token": "SHIB",
     "address": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
     "signal": "BUY",
-    "confidence": 0.74,
-    "price": 0.07728701,
-    "volume_24h": 2950079.76,
-    "price_change_24h": -14.85,
-    "timestamp": "2026-12-10T19:58:13.743919"
+    "confidence": 0.85,
+    "price": 0.09257547,
+    "volume_24h": 2315843.31,
+    "price_change_24h": 7.4,
+    "timestamp": "2026-12-11T10:00:11.140008"
   },
   {
-    "token": "DOGE2",
-    "address": "0xba8a621b4a54e61c442f5ec623687e2a942225ef",
+    "token": "FLOKI",
+    "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
     "signal": "HOLD",
-    "confidence": 0.66,
-    "price": 0.06231758,
-    "volume_24h": 3723845.89,
-    "price_change_24h": 8.36,
-    "timestamp": "2026-12-10T19:58:13.743928"
+    "confidence": 0.8,
+    "price": 0.01609442,
+    "volume_24h": 3209265.43,
+    "price_change_24h": 12.99,
+    "timestamp": "2026-12-11T10:00:11.140025"
+  },
+  {
+    "token": "PEPE",
+    "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+    "signal": "HOLD",
+    "confidence": 0.72,
+    "price": 0.03178164,
+    "volume_24h": 1618994.41,
+    "price_change_24h": -8.71,
+    "timestamp": "2026-12-11T10:00:11.139986"
+  },
+  {
+    "token": "WOJAK",
+    "address": "0x5026f006b85729a8b14553fae6af249ad16c9aab",
+    "signal": "HOLD",
+    "confidence": 0.7,
+    "price": 0.0247546,
+    "volume_24h": 2780179.47,
+    "price_change_24h": 15.78,
+    "timestamp": "2026-12-11T10:00:11.140017"
   }
 ]
