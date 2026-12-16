@@ -3,40 +3,50 @@
     "token": "FLOKI",
     "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
     "signal": "SELL",
-    "confidence": 0.95,
-    "price": 0.08855678,
-    "volume_24h": 3329980.93,
-    "price_change_24h": 23.04,
-    "timestamp": "2026-12-16T04:54:46.521115"
+    "confidence": 0.88,
+    "price": 0.03979091,
+    "volume_24h": 1352354.06,
+    "price_change_24h": 3.51,
+    "timestamp": "2026-12-16T15:44:42.567717"
   },
   {
-    "token": "WOJAK",
-    "address": "0x5026f006b85729a8b14553fae6af249ad16c9aab",
-    "signal": "HOLD",
-    "confidence": 0.77,
-    "price": 0.04538419,
-    "volume_24h": 2279003.23,
-    "price_change_24h": -2.72,
-    "timestamp": "2026-12-16T04:54:46.521123"
+    "token": "DOGE2",
+    "address": "0xba8a621b4a54e61c442f5ec623687e2a942225ef",
+    "signal": "BUY",
+    "confidence": 0.85,
+    "price": 0.09869845,
+    "volume_24h": 3076823.79,
+    "price_change_24h": -8.72,
+    "timestamp": "2026-12-16T15:44:42.567729"
   },
   {
     "token": "SHIB",
     "address": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
     "signal": "BUY",
-    "confidence": 0.77,
-    "price": 0.05328122,
-    "volume_24h": 389369.98,
-    "price_change_24h": 20.01,
-    "timestamp": "2026-12-16T04:54:46.521131"
+    "confidence": 0.8,
+    "price": 0.05490996,
+    "volume_24h": 2868402.69,
+    "price_change_24h": 23.62,
+    "timestamp": "2026-12-16T15:44:42.567708"
+  },
+  {
+    "token": "WOJAK",
+    "address": "0x5026f006b85729a8b14553fae6af249ad16c9aab",
+    "signal": "HOLD",
+    "confidence": 0.73,
+    "price": 0.05354135,
+    "volume_24h": 1129006.93,
+    "price_change_24h": 4.66,
+    "timestamp": "2026-12-16T15:44:42.567723"
   },
   {
     "token": "PEPE",
     "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
-    "signal": "BUY",
-    "confidence": 0.74,
-    "price": 0.02920219,
-    "volume_24h": 2887807.65,
-    "price_change_24h": 7.02,
-    "timestamp": "2026-12-16T04:54:46.521104"
+    "signal": "SELL",
+    "confidence": 0.73,
+    "price": 0.04012261,
+    "volume_24h": 548469.0,
+    "price_change_24h": 21.81,
+    "timestamp": "2026-12-16T15:44:42.567735"
   }
 ]
