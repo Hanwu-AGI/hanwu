@@ -1,42 +1,32 @@
 [
   {
-    "token": "WOJAK",
-    "address": "0x5026f006b85729a8b14553fae6af249ad16c9aab",
-    "signal": "BUY",
-    "confidence": 0.88,
-    "price": 0.08582213,
-    "volume_24h": 1346096.16,
-    "price_change_24h": 19.5,
-    "timestamp": "2026-12-21T00:52:34.089771"
-  },
-  {
-    "token": "FLOKI",
-    "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
-    "signal": "BUY",
-    "confidence": 0.85,
-    "price": 0.02840921,
-    "volume_24h": 2315110.96,
-    "price_change_24h": -12.06,
-    "timestamp": "2026-12-21T00:52:34.089766"
+    "token": "DOGE2",
+    "address": "0xba8a621b4a54e61c442f5ec623687e2a942225ef",
+    "signal": "HOLD",
+    "confidence": 0.97,
+    "price": 0.02433925,
+    "volume_24h": 1148751.79,
+    "price_change_24h": -4.3,
+    "timestamp": "2026-12-21T06:45:55.453809"
   },
   {
     "token": "SHIB",
     "address": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
-    "signal": "BUY",
-    "confidence": 0.79,
-    "price": 0.07644283,
-    "volume_24h": 1562462.91,
-    "price_change_24h": 6.38,
-    "timestamp": "2026-12-21T00:52:34.089750"
+    "signal": "SELL",
+    "confidence": 0.95,
+    "price": 0.07083854,
+    "volume_24h": 2036311.1,
+    "price_change_24h": 23.18,
+    "timestamp": "2026-12-21T06:45:55.453820"
   },
   {
-    "token": "DOGE2",
-    "address": "0xba8a621b4a54e61c442f5ec623687e2a942225ef",
-    "signal": "SELL",
-    "confidence": 0.72,
-    "price": 0.01343242,
-    "volume_24h": 4487108.84,
-    "price_change_24h": -9.56,
-    "timestamp": "2026-12-21T00:52:34.089760"
+    "token": "FLOKI",
+    "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
+    "signal": "HOLD",
+    "confidence": 0.73,
+    "price": 0.0360753,
+    "volume_24h": 3504551.19,
+    "price_change_24h": 13.03,
+    "timestamp": "2026-12-21T06:45:55.453828"
   }
 ]
