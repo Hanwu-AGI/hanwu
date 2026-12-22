@@ -22229,5 +22229,16 @@
     "new_balance": 0.996965,
     "confidence": 0.93,
     "timestamp": "2026-12-22T04:01:53.945631"
+  },
+  {
+    "action": "BUY",
+    "token": "SHIB",
+    "address": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
+    "amount": 0.0072,
+    "outcome": "WIN",
+    "profit_loss": 0.003394,
+    "new_balance": 1.003394,
+    "confidence": 0.97,
+    "timestamp": "2026-12-22T11:55:01.616020"
   }
 ]
