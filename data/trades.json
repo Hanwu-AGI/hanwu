@@ -22262,5 +22262,16 @@
     "new_balance": 1.001021,
     "confidence": 0.86,
     "timestamp": "2026-12-22T23:38:24.894265"
+  },
+  {
+    "action": "BUY",
+    "token": "DOGE2",
+    "address": "0xba8a621b4a54e61c442f5ec623687e2a942225ef",
+    "amount": 0.0141,
+    "outcome": "LOSS",
+    "profit_loss": -0.002307,
+    "new_balance": 0.997693,
+    "confidence": 0.88,
+    "timestamp": "2026-12-23T18:44:50.736714"
   }
 ]
