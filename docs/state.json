@@ -1,7 +1,7 @@
 {
-  "cycle": 3350,
-  "last_update": "2026-12-24T04:39:01.631340",
+  "cycle": 3351,
+  "last_update": "2026-12-24T12:04:18.132765",
   "win_rate": 64.3,
   "total_trades": 2027,
-  "thinking": "patterns emerging..."
+  "thinking": "calibrating signal weights..."
 }
