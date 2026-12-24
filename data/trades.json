@@ -22295,5 +22295,16 @@
     "new_balance": 1.004736,
     "confidence": 0.87,
     "timestamp": "2026-12-24T04:39:01.603193"
+  },
+  {
+    "action": "BUY",
+    "token": "FLOKI",
+    "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
+    "amount": 0.015,
+    "outcome": "WIN",
+    "profit_loss": 0.008844,
+    "new_balance": 1.008844,
+    "confidence": 0.97,
+    "timestamp": "2026-12-24T19:03:30.292656"
   }
 ]
