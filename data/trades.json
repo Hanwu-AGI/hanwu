@@ -22405,5 +22405,16 @@
     "new_balance": 1.003636,
     "confidence": 0.91,
     "timestamp": "2026-12-29T03:52:02.542744"
+  },
+  {
+    "action": "BUY",
+    "token": "WOJAK",
+    "address": "0x5026f006b85729a8b14553fae6af249ad16c9aab",
+    "amount": 0.0113,
+    "outcome": "WIN",
+    "profit_loss": 0.00536,
+    "new_balance": 1.00536,
+    "confidence": 0.91,
+    "timestamp": "2026-12-29T19:39:21.586434"
   }
 ]
