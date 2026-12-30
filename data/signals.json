@@ -1,32 +1,52 @@
 [
   {
-    "token": "SHIB",
-    "address": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
-    "signal": "BUY",
-    "confidence": 0.88,
-    "price": 0.00609862,
-    "volume_24h": 1219814.95,
-    "price_change_24h": -7.4,
-    "timestamp": "2026-12-30T08:13:24.774384"
+    "token": "PEPE",
+    "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+    "signal": "HOLD",
+    "confidence": 0.87,
+    "price": 0.07667687,
+    "volume_24h": 2128984.66,
+    "price_change_24h": -11.72,
+    "timestamp": "2026-12-30T16:21:23.671812"
+  },
+  {
+    "token": "WOJAK",
+    "address": "0x5026f006b85729a8b14553fae6af249ad16c9aab",
+    "signal": "HOLD",
+    "confidence": 0.84,
+    "price": 0.00358212,
+    "volume_24h": 3076905.16,
+    "price_change_24h": 11.5,
+    "timestamp": "2026-12-30T16:21:23.671832"
   },
   {
     "token": "FLOKI",
     "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
-    "signal": "SELL",
+    "signal": "BUY",
     "confidence": 0.83,
-    "price": 0.08147165,
-    "volume_24h": 3801954.88,
-    "price_change_24h": -2.97,
-    "timestamp": "2026-12-30T08:13:24.774365"
+    "price": 0.04811014,
+    "volume_24h": 1326262.06,
+    "price_change_24h": -9.83,
+    "timestamp": "2026-12-30T16:21:23.671837"
   },
   {
-    "token": "PEPE",
-    "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
-    "signal": "HOLD",
-    "confidence": 0.78,
-    "price": 0.04726132,
-    "volume_24h": 2716983.58,
-    "price_change_24h": 9.36,
-    "timestamp": "2026-12-30T08:13:24.774376"
+    "token": "DOGE2",
+    "address": "0xba8a621b4a54e61c442f5ec623687e2a942225ef",
+    "signal": "SELL",
+    "confidence": 0.77,
+    "price": 0.08074532,
+    "volume_24h": 1163383.16,
+    "price_change_24h": -4.35,
+    "timestamp": "2026-12-30T16:21:23.671821"
+  },
+  {
+    "token": "SHIB",
+    "address": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
+    "signal": "BUY",
+    "confidence": 0.74,
+    "price": 0.05274701,
+    "volume_24h": 1272429.78,
+    "price_change_24h": -1.96,
+    "timestamp": "2026-12-30T16:21:23.671827"
   }
 ]
