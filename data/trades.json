@@ -22460,5 +22460,27 @@
     "new_balance": 1.008888,
     "confidence": 0.86,
     "timestamp": "2026-12-31T02:53:16.250900"
+  },
+  {
+    "action": "BUY",
+    "token": "FLOKI",
+    "address": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
+    "amount": 0.012,
+    "outcome": "LOSS",
+    "profit_loss": -0.005761,
+    "new_balance": 0.994239,
+    "confidence": 0.95,
+    "timestamp": "2026-12-31T10:05:02.975875"
+  },
+  {
+    "action": "BUY",
+    "token": "SHIB",
+    "address": "0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
+    "amount": 0.0105,
+    "outcome": "LOSS",
+    "profit_loss": -0.002351,
+    "new_balance": 0.991889,
+    "confidence": 0.88,
+    "timestamp": "2026-12-31T10:05:02.975896"
   }
 ]
