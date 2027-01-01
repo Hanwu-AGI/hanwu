@@ -1,7 +1,7 @@
 {
-  "cycle": 3382,
-  "last_update": "2027-01-01T12:04:36.460827",
+  "cycle": 3383,
+  "last_update": "2027-01-01T20:13:40.559165",
   "win_rate": 64.4,
   "total_trades": 2046,
-  "thinking": "monitoring liquidity pools..."
+  "thinking": "calibrating signal weights..."
 }
