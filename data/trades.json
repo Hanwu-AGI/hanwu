@@ -22482,5 +22482,27 @@
     "new_balance": 0.991889,
     "confidence": 0.88,
     "timestamp": "2026-12-31T10:05:02.975896"
+  },
+  {
+    "action": "BUY",
+    "token": "PEPE",
+    "address": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+    "amount": 0.0136,
+    "outcome": "WIN",
+    "profit_loss": 0.005523,
+    "new_balance": 1.005523,
+    "confidence": 0.94,
+    "timestamp": "2027-01-01T03:53:41.295348"
+  },
+  {
+    "action": "BUY",
+    "token": "DOGE2",
+    "address": "0xba8a621b4a54e61c442f5ec623687e2a942225ef",
+    "amount": 0.0149,
+    "outcome": "WIN",
+    "profit_loss": 0.009288,
+    "new_balance": 1.01481,
+    "confidence": 0.94,
+    "timestamp": "2027-01-01T03:53:41.295367"
   }
 ]
